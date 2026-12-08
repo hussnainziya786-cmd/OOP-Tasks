@@ -1,0 +1,15 @@
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\bin\Debug\net10.0\Basketball Management System.exe
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\bin\Debug\net10.0\Basketball Management System.deps.json
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\bin\Debug\net10.0\Basketball Management System.runtimeconfig.json
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\bin\Debug\net10.0\Basketball Management System.dll
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\bin\Debug\net10.0\Basketball Management System.pdb
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\obj\Debug\net10.0\Basketball Management System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\obj\Debug\net10.0\Basketball Management System.AssemblyInfoInputs.cache
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\obj\Debug\net10.0\Basketball Management System.AssemblyInfo.cs
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\obj\Debug\net10.0\Basketball Management System.csproj.CoreCompileInputs.cache
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\obj\Debug\net10.0\Basketball Management System.dll
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\obj\Debug\net10.0\refint\Basketball Management System.dll
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\obj\Debug\net10.0\Basketball Management System.pdb
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\obj\Debug\net10.0\Basketball Management System.genruntimeconfig.cache
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\obj\Debug\net10.0\ref\Basketball Management System.dll
+C:\Users\Hussnain\source\repos\Basketball Management System\Basketball Management System\obj\Debug\net10.0\Basketba.28C4E1DD.Up2Date
