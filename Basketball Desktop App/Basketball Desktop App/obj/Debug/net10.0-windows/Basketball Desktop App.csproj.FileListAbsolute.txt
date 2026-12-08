@@ -1,0 +1,18 @@
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\bin\Debug\net10.0-windows\players.txt
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\bin\Debug\net10.0-windows\Basketball Desktop App.exe
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\bin\Debug\net10.0-windows\Basketball Desktop App.deps.json
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\bin\Debug\net10.0-windows\Basketball Desktop App.runtimeconfig.json
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\bin\Debug\net10.0-windows\Basketball Desktop App.dll
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\bin\Debug\net10.0-windows\Basketball Desktop App.pdb
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\Basketball Desktop App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\Basketball Desktop App.AssemblyInfoInputs.cache
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\Basketball Desktop App.AssemblyInfo.cs
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\Basketball Desktop App.csproj.CoreCompileInputs.cache
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\Basketball Desktop App.dll
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\refint\Basketball Desktop App.dll
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\Basketball Desktop App.pdb
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\Basketball Desktop App.genruntimeconfig.cache
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\ref\Basketball Desktop App.dll
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\Basketba.1774917A.Up2Date
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\BasketballDesktopApp.Forms.LoginForm.resources
+C:\Users\Hussnain\Downloads\Basketball_Desktop_App\Basketball Desktop App\Basketball Desktop App\obj\Debug\net10.0-windows\Basketball Desktop App.csproj.GenerateResource.cache
